@@ -6,6 +6,8 @@ from gen_tzinfo import allzones
 
 from pytz import __version__
 
+import utils.transport
+import utils.session
 boilerplate = r"""msgid ""
 msgstr ""
 "Project-Id-Version: pytz %s\n"
